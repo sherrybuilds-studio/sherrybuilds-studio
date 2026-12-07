@@ -41,3 +41,5 @@ Based in Berlin · Available for AI engineering work · Second-year computer sci
 
 **Stack:** Python, FastAPI, Claude API and Claude Code, OpenRouter, Vapi, ChromaDB, sentence-transformers, PostgreSQL and Supabase, Docker, GitHub Actions, Next.js and TypeScript.
 **Languages:** English (fluent), Urdu (native), German (A2, learning).
+
+Most commits come from my own AI agent system: coding agents and automatic syncs commit under my name, and every change goes through review, tests and my approval.
